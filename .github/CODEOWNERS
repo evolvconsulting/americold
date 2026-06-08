@@ -1,0 +1,4 @@
+# /docs - owns architecture, timeline, estimates
+# /sql - owns SQL templates
+# /runbooks - owns operational procedures
+# /training - owns training materials
